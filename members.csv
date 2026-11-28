@@ -1,0 +1,5 @@
+member_id,name,email,active
+M001,Alice Johnson,alice@example.com,True
+M002,David Wilson,david@example.com,True
+M003,Priya Sharma,priya@example.com,True
+M005,Arpan Bhatt,arpanbhat@example.com,True

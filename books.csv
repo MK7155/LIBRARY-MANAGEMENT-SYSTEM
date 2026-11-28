@@ -1,0 +1,10 @@
+book_id,title,author,isbn,year,available
+B001,Python Programming,John Smith,9780000000001,2022,True
+B002,Data Structures,Emily Brown,9780000000002,2021,True
+B003,Software Engineering,Michael Green,9780000000003,2023,True
+B004,Introduction to Algorithms,Thomas Cormen,9780000000004,2020,True
+B005,Database Systems,Abraham Silberschatz,9780000000005,2022,True
+B006,Database Design,Aram Gil,12345678900,2024,True
+B007,Data Wrangling,Adam Hog,12343567890,2024,True
+B008,Data Manipulation,Arpan Bhat,1234567890,2026,True
+B010,Big data,Alex Dam,234123456890,2021,True
